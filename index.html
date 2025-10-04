@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.1">
+  <title>Gadgetize</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.min.css">
+</head>
+
+<body>
+  <header>
+    <div class="header">
+      <div class="container">
+        <div class="row">
+          <div class="wel-massage col-6">
+            <p>Welcome to Worldwide Electronics Store</p>
+          </div>
+          <div class="right-side col-6 d-flex justify-content-end gap-5 py-2">
+            <div class="dropdown d-flex">
+              <button class="btn btn-close-white dropdown-toggle " type="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                English
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">English</a></li>
+                <li><a class="dropdown-item" href="#">Espanol</a></li>
+                <li><a class="dropdown-item" href="#">Italaino</a></li>
+              </ul>
+            </div>
+            <div class="dropdown">
+              <button class="btn btn-close-white dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Poland
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Austraila(PKR Rs)</a></li>
+                <li><a class="dropdown-item" href="#">Italy(PKR Rs)</a></li>
+                <li><a class="dropdown-item" href="#">Norway(PKR Rs)</a></li>
+                <li><a class="dropdown-item" href="#">Spain(PKR Rs)</a></li>
+                <li><a class="dropdown-item" href="#">Portugal(PKR Rs)</a></li>
+                <li><a class="dropdown-item" href="#">Germain(PKR Rs)</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="header-content">
+        <div class="row align-items-center justify-content-end">
+          <div class="col-3 d-xl-none">
+            <div class="offcanv">
+              <i class="fa-solid fa-bars" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions"
+                aria-controls="offcanvasWithBothOptions"></i>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3">
+            <div class="logo">
+              <img src="imgs/logo_140x@2x.png" alt="">
+            </div>
+          </div>
+          <div class=" col-lg-5 d-none d-xl-flex">
+            <div class="search-input">
+              <div class="dropdown">
+                <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  All categories
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Action</a></li>
+                  <li><a class="dropdown-item" href="#">Another action</a></li>
+                  <li><a class="dropdown-item" href="#">Something else here</a></li>
+                </ul>
+              </div>
+              <input type="text" placeholder="Search....">
+              <button>Search</button>
+            </div>
+          </div>
+          <div class="col-3 col-lg-4">
+            <div class="controls">
+              <a href="#" class="d-none d-xl-flex">
+                <i class="fa-regular fa-user"></i>
+                <div class="i-controler">
+                  <span>Login</span>
+                  <span>
+                    Acount
+                  </span>
+                </div>
+              </a>
+              <a href="#" class="d-none d-xl-flex">
+                <div class="icon-notify">
+                  <i class="fa-regular fa-heart"></i>
+                  <div class="notify">2</div>
+                </div>
+              </a>
+              <a href="#">
+                <div class="icon-notify">
+                  <i class="fa-solid fa-cart-shopping"></i>
+                  <div class="notify">2</div>
+                </div>
+                <div class="i-controler d-none d-md-block">
+                  <span>Your Cart</span>
+                  <span>
+                    $9.000
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="offcanvas offcanvas-start" data-bs-scroll="true" tabindex="-1" id="offcanvasWithBothOptions"
+      aria-labelledby="offcanvasWithBothOptionsLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasWithBothOptionsLabel">Backdrop with scrolling</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <p>Try scrolling the rest of the page to see this option in action.</p>
+      </div>
+    </div>
+
+    <div class="nav-foot d-flex d-xl-none">
+      <div class="container">
+        <div class="nav-content">
+
+          <div class="nav-icon-con">
+            <a href="#">
+              <i class="fa-regular fa-house"></i>
+            </a>
+          </div>
+          <div class="nav-icon-con">
+            <a href="#">
+              <i class="fa-solid fa-shop"></i>
+            </a>
+          </div>
+          <div class="nav-icon-con">
+            <a href="#">
+              <div class="icon-notify">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <div class="notify">2</div>
+              </div>
+            </a>
+          </div>
+          <div class="nav-icon-con">
+            <a href="#">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+          </div>
+          <div class="nav-icon-con">
+            <a href="#">
+              <div class="icon-notify">
+                <i class="fa-solid fa-heart"></i>
+                <div class="notify">2</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="dropnav d-flex justify-content-center my-4">
+      <ul class="nav nav-tabs">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Product</a>
+          <ul class="dropdown-menu ">
+            <li><a class="dropdown-item" href="#">LabTop</a></li>
+            <li><a class="dropdown-item" href="#">Mobile</a></li>
+            <li><a class="dropdown-item" href="#">Mouse</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Separated link</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Blog</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Blog List</a></li>
+            <li><a class="dropdown-item" href="#">Blog Details</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Separated link</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Pages</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">About Us</a></li>
+            <li><a class="dropdown-item" href="#">Contect</a></li>
+            <li><a class="dropdown-item" href="#">Our Team</a></li>
+            <li><a class="dropdown-item" href="#">Fags</a></li>
+            <li><a class="dropdown-item" href="#">404</a></li>
+            <li><a class="dropdown-item" href="#">Account</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="disc-nav" style="margin: 10px 30px; ">
+        <a href="#">
+          <p style="color: #92949f;">Sale $20 Off Your First Order.</p>
+        </a>
+      </div>
+    </div>
+    
+  </nav>
+
+   <main>
+      <section id="Landing" style="background: white;">
+        <div class="container">
+          <div class="landing">
+            <div class="row g-4">
+              <div class="col-xl-8">
+                <div id="carouselExampleCaptions" class=" carousel slide carousel-fade" data-bs-ride="carousel">
+                  <div class="carousel-inner ">
+                    <div class="carousel-item active">
+                      <div class="land-card land-img-con">
+                        <img src="imgs/hero-Banner-1.2.png" class="d-block w-100" alt="...">
+                        <img src="imgs/hero-Banner-m-2.png" class="d-block w-100" alt="">
+                        <div class="land-card-info">
+                          <span>New Arrivals</span>
+                          <h1><span>4K</span> LCD <br> Radiant View LCD</h1>
+                          <span>New Arrivals</span>
+                          <a href="#">Shop Now</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="carousel-item">
+                      <div class="land-card land-img-con">
+                        <img src="imgs/hero-Banner-1.3.png" class="d-block w-100" alt="...">
+                        <img src="imgs/hero-Banner-m-3.png" class="d-block w-100" alt="">
+                        <div class="land-card-info">
+                          <span>New Arrivals</span>
+                          <h1><span>4K</span> LCD <br> Radiant View LCD</h1>
+                          <span>New Arrivals</span>
+                          <a href="#">Shop Now</a>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="carousel-item">
+                      <div class="land-card land-img-con">
+                        <img src="imgs/hero-Banner.png" class="d-block w-100" alt="...">
+                        <img src="imgs/hero-Banner-mb.png" class="d-block w-100" alt="">
+                        <div class="land-card-info">
+                          <span>New Arrivals</span>
+                          <h1><span>4K</span> LCD <br> Radiant View LCD</h1>
+                          <span>New Arrivals</span>
+                          <a href="#">Shop Now</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                      aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                      aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                      aria-label="Slide 3"></button>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4">
+                <div class="row g-3">
+                  <div class="col-12">
+                    <div class="land-card land-img-con2">
+                      <img src="imgs/hero-Banner-2.png" class="d-block w-100" alt="...">
+                      <div class="land-card-info">
+                        <h4>Mobile <br> Nexus Mobile Pro 256GB</h4>
+                        <p>Limited Time: Online Only!</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="land-card land-img-con2">
+                      <img src="imgs/hero-Banner-3.png" class="d-block w-100" alt="...">
+                      <div class="land-card-info">
+                        <h4>Mobile <br> Nexus Mobile Pro 256GB</h4>
+                        <p>Limited Time: Online Only!</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="laber_tamb">
+        <div class="container">
+          <div class="content-list">
+            <div class="slick-carousal d-flex justify-content-center">
+              <div class="cat">
+                <img src="imgs/cat08 (1).png" alt="">
+                <br>
+                <a href="#">Mobile Phone</a>
+                <br>
+                <span>10 + items</span>
+              </div>
+              <div class="cat">
+                <img src="imgs/cat05.png" alt="">
+                <br>
+                <a href="#">Keyboard</a>
+                <br>
+                <span>10 + items</span>
+              </div>
+              <div class="cat">
+                <img src="imgs/cat10.png" alt="">
+                <br>
+                <a href="#">Joysticks</a>
+                <br>
+                <span>10 + items</span>
+              </div>
+              <div class="cat">
+                <img src="imgs/cat06 (1).png" alt="">
+                <br>
+                <a href="#">Tv & LCD</a>
+                <br>
+                <span>10 + items</span>
+              </div>
+              <div class="cat">
+                <img src="imgs/cat01 (1).png" alt="">
+                <br>
+                <a href="#">HeadPhone</a>
+                <br>
+                <span>10 + items</span>
+              </div>
+              <div class="cat">
+                <img src="imgs/cat07.png" alt="">
+                <br>
+                <a href="#">RGB Mouse</a>
+                <br>
+                <span>10 + items</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="Feature_products">
+        <div class="container">
+          <div class="fea-head ">
+            <h4>Feature Products</h4>
+            <div class="links">
+              <a href="#"> <i class="fa-regular fa-circle-dot fa-2xs"></i>All product</a>
+              <a href="#"><i class="fa-regular fa-circle-dot fa-2xs"></i>Laptop</a>
+              <a href="#"><i class="fa-regular fa-circle-dot fa-2xs"></i>Keyboard</a>
+              <a href="#"><i class="fa-regular fa-circle-dot fa-2xs"></i>Mouse</a>
+              <a href="#"><i class="fa-regular fa-circle-dot fa-2xs"></i>Headphone</a>
+            </div>
+          </div>
+          <div class="row g-3">
+
+            <div class="col-md-3">
+              <div class="special-offer-card">
+                <p class="special-title">Special Offer</p>
+                <img src="imgs/gamejoystick.png" alt="Controller" class="special-img">
+                <p class="special-name">Aero Control Pro Joysticks</p>
+                <p class="special-price">$120.00</p>
+              </div>
+            </div>
+
+            <!-- Product 1 -->
+            <div class="col-md-3">
+              <div class="product-card">
+                <div class="product-badge">New</div>
+                <div class="pro-img">
+                  <img src="imgs/pro07.png" alt="" style="margin: 10px;">
+                </div>
+                <h6 class="product-name">iPad Standard Plus</h6>
+                <p class="product-desc">Lorem ipsum dolor sit amet consectetur. Est morbi cum bibendum id eleifend
+                  ultrices…</p>
+                <div class="product-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class=" fa-solid fa-star"></i>
+                  <i class=" fa-solid fa-star"></i>
+                  <i class=" fa-solid fa-star" style="color: #ccc;"></i>
+                  <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                  <span class="review">( 1 review )</span>
+                </div>
+                <p class="product-price">Rs.9,800.00</p>
+                <button class="btn btn-outline-success w-100">Add to cart</button>
+              </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-md-3">
+              <div class="product-card">
+                <div class="product-badge">New</div>
+                <div class="pro-img">
+                  <img src="imgs/pro03.png" alt="">
+                </div>
+                <h6 class="product-name">Nexus Mobile Pro</h6>
+                <p class="product-desc">Lorem ipsum dolor sit amet consectetur. Est morbi cum bibendum id eleifend
+                  ultrices…</p>
+                <div class="product-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class=" fa-solid fa-star"></i>
+                  <i class=" fa-solid fa-star"></i>
+                  <i class=" fa-solid fa-star" style="color: #ccc;"></i>
+                  <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                  <span class="review">( 1 review )</span>
+                </div>
+                <p class="product-price">Rs.50,000.00</p>
+                <button class="btn btn-outline-success w-100">Add to cart</button>
+              </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-md-3">
+              <div class="product-card">
+                <div class="product-badge">New</div>
+                <div class="pro-img">
+                  <img src="imgs/pro01.png" alt="">
+                </div>
+                <h6 class="product-name">Pure Bass Headphones</h6>
+                <p class="product-desc">Lorem ipsum dolor sit amet consectetur. Est morbi cum bibendum id eleifend
+                  ultrices…</p>
+                <div class="product-rating">
+                  <i class="fa-solid fa-star"></i>
+                  <i class=" fa-solid fa-star"></i>
+                  <i class=" fa-solid fa-star"></i>
+                  <i class=" fa-solid fa-star" style="color: #ccc;"></i>
+                  <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                  <span class="review">( 1 review )</span>
+                </div>
+                <p class="product-price">Rs.6,000.00</p>
+                <button>Add to Card</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+      <section id="Popular_product">
+        <div class="container">
+          <div class="Pop-head">
+            <h4>Popular Products</h4>
+            <div class="links">
+              <a href="#"> <i class="fa-regular fa-circle-dot fa-2xs"></i>All product</a>
+              <a href="#"><i class="fa-regular fa-circle-dot fa-2xs"></i>Laptop</a>
+              <a href="#"><i class="fa-regular fa-circle-dot fa-2xs"></i>Keyboard</a>
+              <a href="#"><i class="fa-regular fa-circle-dot fa-2xs"></i>Mouse</a>
+              <a href="#"><i class="fa-regular fa-circle-dot fa-2xs"></i>Headphone</a>
+            </div>
+          </div>
+          <div class="pop-product">
+            <div class="product">
+              <div class="product-inner">
+                <!-- card 1 -->
+                <div class="product-card">
+                  <div class="product-badge">New</div>
+                  <div class="pro-img">
+                    <img src="imgs/pro07.png" alt="" style="margin: 10px;">
+                  </div>
+                  <h6 class="product-name">iPad Standard Plus</h6>
+                  <p class="product-desc">Lorem ipsum dolor sit amet consectetur. Est morbi cum bibendum id eleifend
+                    ultrices…</p>
+                  <div class="product-rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class=" fa-solid fa-star"></i>
+                    <i class=" fa-solid fa-star"></i>
+                    <i class=" fa-solid fa-star" style="color: #ccc;"></i>
+                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                    <span class="review">( 1 review )</span>
+                  </div>
+                  <p class="product-price">Rs.9,800.00</p>
+                  <button class="btn btn-outline-success w-100">Add to cart</button>
+                </div>
+                <!-- card 2 -->
+                <div class="product-card">
+                  <div class="product-badge">New</div>
+                  <div class="pro-img">
+                    <img src="imgs/pro07.png" alt="" style="margin: 10px;">
+                  </div>
+                  <h6 class="product-name">iPad Standard Plus</h6>
+                  <p class="product-desc">Lorem ipsum dolor sit amet consectetur. Est morbi cum bibendum id eleifend
+                    ultrices…</p>
+                  <div class="product-rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class=" fa-solid fa-star"></i>
+                    <i class=" fa-solid fa-star"></i>
+                    <i class=" fa-solid fa-star" style="color: #ccc;"></i>
+                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                    <span class="review">( 1 review )</span>
+                  </div>
+                  <p class="product-price">Rs.9,800.00</p>
+                  <button class="btn btn-outline-success w-100">Add to cart</button>
+                </div>
+                <!-- card 3 -->
+                <div class="product-card">
+                  <div class="product-badge">New</div>
+                  <div class="pro-img">
+                    <img src="imgs/pro07.png" alt="" style="margin: 10px;">
+                  </div>
+                  <h6 class="product-name">iPad Standard Plus</h6>
+                  <p class="product-desc">Lorem ipsum dolor sit amet consectetur. Est morbi cum bibendum id eleifend
+                    ultrices…</p>
+                  <div class="product-rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class=" fa-solid fa-star"></i>
+                    <i class=" fa-solid fa-star"></i>
+                    <i class=" fa-solid fa-star" style="color: #ccc;"></i>
+                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                    <span class="review">( 1 review )</span>
+                  </div>
+                  <p class="product-price">Rs.9,800.00</p>
+                  <button class="btn btn-outline-success w-100">Add to cart</button>
+                </div>
+                <!-- card 4 -->
+                <div class="product-card">
+                  <div class="product-badge">New</div>
+                  <div class="pro-img">
+                    <img src="imgs/pro07.png" alt="" style="margin: 10px;">
+                  </div>
+                  <h6 class="product-name">iPad Standard Plus</h6>
+                  <p class="product-desc">Lorem ipsum dolor sit amet consectetur. Est morbi cum bibendum id eleifend
+                    ultrices…</p>
+                  <div class="product-rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class=" fa-solid fa-star"></i>
+                    <i class=" fa-solid fa-star"></i>
+                    <i class=" fa-solid fa-star" style="color: #ccc;"></i>
+                    <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                    <span class="review">( 1 review )</span>
+                  </div>
+                  <p class="product-price">Rs.9,800.00</p>
+                  <button class="btn btn-outline-success w-100">Add to cart</button>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="AD_Shop">
+        <div class="banner-bg">
+         <div class="container">
+          <div class="row">
+            <div class="ad-content">
+              <div class="left-content col-xl-4">
+                <h2>
+                  Big Savings Await!
+                  <br>
+                  <span>Shop Now</span>   
+                  for Unbeatable Deals!
+                </h2>
+              </div>
+              <div class="center-content col-xl-4">
+                <img src="imgs/sale-banner-1.png" alt="">
+              </div>
+              <div class="right-content col-xl-4">
+                <img src="imgs/sale-banner-2.png" alt="">
+              </div>
+            </div>
+          </div>
+         </div>  
+        </div>
+        
+      </section>
+      <section id="Rec_Products">
+        <div class="container">
+          <div class="Rec-head">
+            <h2> Recommended Products</h2>
+            <a href="#">Show All <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="Rec-body">
+            <div class="Rec-products" id="Pros">
+              <div class="product">
+                <div class="pro-inner">
+                  <div class="pro-img">
+                    <a href="#">
+                      <img src="imgs/pro07.png" alt="">
+                      <img src="imgs/pro03.png" alt="">
+                    </a>
+                  </div>
+                  <div class="pro-info">
+                    <a href="#">
+                      <h5>Supreme Tech phone</h5>
+                    </a>
+                    <p>Lorem ipsum dolor sit amet consectetur. Est morbi cum...</p>
+                    <div class="pro-rate">
+                      <i class="fa-solid fa-star"></i>
+                      <i class=" fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" style="color: #ccc;"></i>
+                      <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                      <span>(1 review)</span>
+                    </div>
+                    <div class="pro-price">
+                      <span><del>$90.00</del></span>
+                      <span>$60.00</span>
+                    </div>
+                    <button>Add To Cart</button>
+                  </div>
+                  <div class="pro-controls">
+                    <div class="icon-con">
+                      <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="icon-con">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="icon-con">
+                      <i class="fa-solid fa-code-compare"></i>
+                    </div>
+
+                  </div>
+                  <div class="pro-discont">
+                    -20%
+                  </div>
+                </div>
+              </div>
+              <div class="product">
+                <div class="pro-inner">
+                  <div class="pro-img">
+                    <a href="#">
+                      <img src="imgs/pro04.png" alt="">
+                      <img src="imgs/cat03.png" alt="">
+                    </a>
+                  </div>
+                  <div class="pro-info">
+                    <a href="#">
+                      <h5>Pure Bass Headphones</h5>
+                    </a>
+                    <p>Lorem ipsum dolor sit amet consectetur. Est morbi cum...</p>
+                    <div class="pro-rate">
+                      <i class="fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" style="color: #ccc;"></i>
+                      <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                      <span>(1 review)</span>
+                    </div>
+                    <div class="pro-price">
+                      <span><del>$90.00</del></span>
+                      <span>$60.00</span>
+                    </div>
+                    <button>Add To Cart</button>
+                  </div>
+                  <div class="pro-controls">
+                    <div class="icon-con">
+                      <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="icon-con">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="icon-con">
+                      <i class="fa-solid fa-code-compare"></i>
+                    </div>
+
+                  </div>
+                  <div class="pro-discont">
+                    -20%
+                  </div>
+                </div>
+              </div>
+              <div class="product">
+                <div class="pro-inner">
+                  <div class="pro-img">
+                    <a href="#">
+                      <img src="imgs/pro06.png" alt="">
+                      <img src="imgs/cat01 (1).png" alt="">
+                    </a>
+                  </div>
+                  <div class="pro-info">
+                    <a href="#">
+                      <h5>Pure Bass Headphones</h5>
+                    </a>
+                    <p>Lorem ipsum dolor sit amet consectetur. Est morbi cum...</p>
+                    <div class="pro-rate">
+                      <i class="fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" style="color: #ccc;"></i>
+                      <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                      <span>(1 review)</span>
+                    </div>
+                    <div class="pro-price">
+                      <span><del>$90.00</del></span>
+                      <span>$60.00</span>
+                    </div>
+                    <button>Add To Cart</button>
+                  </div>
+                  <div class="pro-controls">
+                    <div class="icon-con">
+                      <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="icon-con">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="icon-con">
+                      <i class="fa-solid fa-code-compare"></i>
+                    </div>
+
+                  </div>
+                  <div class="pro-discont">
+                    -20%
+                  </div>
+                </div>
+              </div>
+              <div class="product">
+                <div class="pro-inner">
+                  <div class="pro-img">
+                    <a href="#">
+                      <img src="imgs/pro05.png" alt="">
+                      <img src="imgs/cat03.png" alt="">
+                    </a>
+                  </div>
+                  <div class="pro-info">
+                    <a href="#">
+                      <h5>Pure Bass Headphones</h5>
+                    </a>
+                    <p>Lorem ipsum dolor sit amet consectetur. Est morbi cum...</p>
+                    <div class="pro-rate">
+                      <i class="fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" style="color: #ccc;"></i>
+                      <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                      <span>(1 review)</span>
+                    </div>
+                    <div class="pro-price">
+                      <span><del>$90.00</del></span>
+                      <span>$60.00</span>
+                    </div>
+                    <button>Add To Cart</button>
+                  </div>
+                  <div class="pro-controls">
+                    <div class="icon-con">
+                      <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="icon-con">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="icon-con">
+                      <i class="fa-solid fa-code-compare"></i>
+                    </div>
+
+                  </div>
+                  <div class="pro-discont">
+                    -20%
+                  </div>
+                </div>
+              </div>
+              <div class="product">
+                <div class="pro-inner">
+                  <div class="pro-img">
+                    <a href="#">
+                      <img src="imgs/pro02.png" alt="">
+                      <img src="imgs/cat06.png" alt="">
+                    </a>
+                  </div>
+                  <div class="pro-info">
+                    <a href="#">
+                      <h5>Pure Bass Headphones</h5>
+                    </a>
+                    <p>Lorem ipsum dolor sit amet consectetur. Est morbi cum...</p>
+                    <div class="pro-rate">
+                      <i class="fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" "></i>
+                                    <i class=" fa-solid fa-star" style="color: #ccc;"></i>
+                      <i class="fa-solid fa-star" style="color: #ccc;"></i>
+                      <span>(1 review)</span>
+                    </div>
+                    <div class="pro-price">
+                      <span><del>$90.00</del></span>
+                      <span>$60.00</span>
+                    </div>
+                    <button>Add To Cart</button>
+                  </div>
+                  <div class="pro-controls">
+                    <div class="icon-con">
+                      <i class="fa-regular fa-heart"></i>
+                    </div>
+                    <div class="icon-con">
+                      <i class="fa-regular fa-eye"></i>
+                    </div>
+                    <div class="icon-con">
+                      <i class="fa-solid fa-code-compare"></i>
+                    </div>
+
+                  </div>
+                  <div class="pro-discont">
+                    -20%
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="Mobile_brand" class="bg-white">
+        <div class="brands">
+          <a href="#">
+            <img src="imgs/Brand01.png" alt="">
+          </a>
+          <a href="#">
+            <img src="imgs/Brand02.png" alt="">
+          </a>
+          <a href="#">
+            <img src="imgs/Brand03.png" alt="">
+          </a>
+          <a href="#">
+            <img src="imgs/Brand04.png" alt="">
+          </a>
+          <a href="#">
+            <img src="imgs/Brand05.png" alt="">
+          </a>
+        </div>
+      </section>
+      <section id="Latest_Blogs">
+        <div class="contianer">
+          <div class="Blog-head">
+            <h2>Latest Blogs</h2>
+            <a href="#">See All Post<i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="cards-container">
+        
+            <div class="card">
+              <img src="imgs/blog01.png" alt="Charging Devices">
+              <div class="card-content">
+                <p class="card-date">Dec 11, 2024</p>
+                <h3>Exploring the Benefits of Multi-Device Charging Stations</h3>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur. Molestie cras volutpat fringilla pellentesque lobortis…</p>
+                <a href="#" class="read-more">Read More →</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="imgs/blog02.png" alt="Game Controllers">
+              <div class="card-content">
+                <p class="card-date">Dec 11, 2024</p>
+                <h3>Gaming Grasp: Navigating the World of Game Controllers</h3>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur. Molestie cras volutpat fringilla pellentesque lobortis…</p>
+                <a href="#" class="read-more">Read More →</a>
+              </div>
+            </div>
+        
+            
+            <div class="card">
+              <img src="imgs/blog03.png" alt="Ultra HD">
+              <div class="card-content">
+                <p class="card-date">Dec 11, 2024</p>
+                <h3>The 4K Perspective: Gaining Insights into Ultra HD...</h3>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur. Molestie cras volutpat fringilla pellentesque lobortis…</p>
+                <a href="#" class="read-more">Read More →</a>
+              </div>
+            </div>
+            
+            <div class="card">
+              <img src="imgs/blog04.png" alt="Gadgets">
+              <div class="card-content">
+                <p class="card-date"> Dec 11, 2024</p>
+                <h3>Gizmo Galore: Exploring the Coolest Gadgets on the Market</h3>
+                <p class="card-text">Lorem ipsum dolor sit amet consectetur. Molestie cras volutpat fringilla pellentesque lobortis…</p>
+                <a href="#" class="read-more">Read More →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+      <button id="btn" class="up-btn">^</button>
+   </main>
+
+   <footer class="footer">
+
+    <div class="footer-icons-row">
+      <div class="icon-item">
+        <i class="fa-solid fa-fingerprint"></i>
+        <p class="title">Easy Returns</p>
+        <a href="#">From handpicked sellers</a>
+      </div>
+      <div class="icon-item">
+        <i class="fa-solid fa-truck-fast"></i>
+        <p class="title">Fast Delivery</p>
+        <a href="#">Delivery in 24 hours max!</a>
+      </div>
+      <div class="icon-item">
+        <i class="fa-solid fa-money-check-dollar"></i>
+        <p class="title">Safe Payment</p>
+        <a href="#">100% secure payments</a>
+      </div>
+      <div class="icon-item">
+        <i class="fa-solid fa-percent"></i>
+        <p class="title">Online Discount</p>
+        <a href="#">Add multi-buy discount</a>
+      </div>
+      <div class="icon-item">
+        <i class="fa-solid fa-headset"></i>
+        <p class="title">Need Help</p>
+        <a href="#">Dedicated 24/7 Support</a>
+      </div>
+      <div class="icon-item">
+        <i class="fa-solid fa-filter"></i>
+        <p class="title">Curated Items</p>
+        <a href="#">From handpicked sellers</a>
+      </div>
+    </div>
+
+    <div class="footer-main">
+      <div class="footer-col logo-col">
+        <img src="imgs/logo_140x@2x.png" alt="GADGETIZE Logo" class="logo"> <!-- استبدل logo.png بالصورة الحقيقية -->
+        <p>Lorem ipsum dolor sit amet consectetur. Eu dolor faucibus sit fames elit ac. Hendrerit ultrices morbi faucibus.</p>
+        <h4>Follow Us!</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Find It Fast</h4>
+        <a href="#">Laptop & Computer</a>
+        <a href="#">Camera & Photo</a>
+        <a href="#">Smartphone & Tablet</a>
+        <a href="#">TV & Audio</a>
+        <a href="#">Home & Electronic</a>
+        <a href="#">Headphone & Speakers</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Link</h4>
+        <a href="#">Home Page</a>
+        <a href="#">About Us</a>
+        <a href="#">Shop Now</a>
+        <a href="#">Signup</a>
+        <a href="#">Login</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <a href="#">My Account</a>
+        <a href="#">Track Your Order</a>
+        <a href="#">Products</a>
+        <a href="#">Customer Service</a>
+        <a href="#">Returns/Exchange</a>
+        <a href="#">FAQs</a>
+      </div>
+
+      <div class="footer-col contact-col">
+        <div class="contact-info">
+          <i class="fa-solid fa-location-dot"></i>
+          <p>26 South Street, New York, NY 98, USA.</p>
+        </div>
+        <div class="contact-info">
+          <i class="fa-solid fa-envelope"></i>
+          <p>exampleinfo@gmail.com</p>
+        </div>
+
+        <h4>Subscribe Our Newsletter</h4>
+        <form class="newsletter">
+          <input type="email" placeholder="Your email address..." required>
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </footer>
+  
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
